@@ -9,6 +9,9 @@ from browser_use.browser.events import BrowserStartEvent
 from browser_use.browser.profile import BrowserProfile
 
 
+
+
+
 async def analyze_frame_hierarchy(url):
 	"""Analyze and display complete frame hierarchy for a URL."""
 
